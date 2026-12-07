@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="Un petit univers créé spécialement pour Kelly.">
+  <title>Princesse Kelly — Un univers rien que pour toi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-note">Fait avec amour, spécialement pour toi  Kelly <span>♡</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Princesse Kelly, accueil">
+      <span class="brand-flower">✿</span>
+      <span>Princesse <b>Kelly</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#galerie">Sa galerie</a>
+      <a href="#souvenirs">Nos souvenirs</a>
+      <a href="#lettre">Lettre d'amour</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-label="Activer la musique">
+      <span class="music-icon">♫</span><span id="musicLabel">Musique</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero section" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>✧</span> Un petit univers rien que pour toi <span>✧</span></p>
+        <h1>Bienvenue chez<br><em>Princesse Kelly</em></h1>
+        <p class="hero-text">Parce que certaines personnes méritent un endroit spécial, voici un petit monde rempli de douceur, de souvenirs et de mots tendres.</p>
+        <a class="button button-primary" href="#galerie">Découvrir ton univers <span>♡</span></a>
+        <div class="hero-signature">With love, toujours.</div>
+      </div>
+      <div class="hero-art">
+        <div class="sunburst"></div>
+        <div class="hero-photo photo-frame">
+          <!-- Remplace kelly-cover.jpg par le nom de ta photo -->
+          <img src="assets/images/her/kelly-cover.jpeg" alt="Photo de Kelly" onerror="this.style.display='none'; this.parentElement.classList.add('photo-empty');">
+          <span class="photo-placeholder">Ajoute ici<br>une belle photo<br>de Kelly ♡</span>
+          <span class="tape tape-top"></span>
+        </div>
+        <span class="floating-heart heart-one">♡</span>
+        <span class="floating-heart heart-two">♥</span>
+        <span class="little-flower">✿</span>
+        <div class="hero-caption">My Princess <span>♡</span></div>
+      </div>
+      <a class="scroll-cue" href="#message">Défiler doucement <span>↓</span></a>
+    </section>
+
+    <section class="intro section" id="message">
+      <div class="section-heading">
+        <span class="eyebrow">Une petite pensée</span>
+        <h2>Tu es une jolie partie<br>de mon histoire.</h2>
+        <span class="heading-flourish">❦</span>
+      </div>
+      <p class="intro-quote">« Il y a des personnes qui rendent les journées plus belles simplement en existant. Toi, Kelly, tu fais partie de ces personnes. »</p>
+      <p class="intro-small">Ce site est un petit cadeau numérique, une façon de te rappeler que tu es précieuse.</p>
+    </section>
+
+    <section class="gallery-section section" id="galerie">
+      <div class="section-heading">
+        <span class="eyebrow">Chapter one · Her beautiful moments</span>
+        <h2>La galerie de <em>Kelly</em></h2>
+        <p>Des sourires, des instants et toute cette beauté qui mérite d'être gardée.</p>
+      </div>
+      <div class="photo-grid her-grid">
+        <button class="gallery-card card-tall" data-full="assets/images/her/kelly-1.jpg" aria-label="Agrandir la photo de Kelly">
+          <img src="assets/images/her/kelly-1.jpeg" alt="Kelly — photo 1" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+          <span class="image-placeholder">Ajoute kelly-1.jpg</span><span class="card-caption">Un sourire à garder ♡</span>
+        </button>
+        <button class="gallery-card card-tilt-left" data-full="assets/images/her/kelly-2.jpg" aria-label="Agrandir la photo de Kelly">
+          <img src="assets/images/her/kelly-2.jpeg" alt="Kelly — photo 2" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+          <span class="image-placeholder">Ajoute kelly-2.jpg</span><span class="card-caption">Simply beautiful</span>
+        </button>
+        <button class="gallery-card card-tilt-right" data-full="assets/images/her/kelly-3.jpg" aria-label="Agrandir la photo de Kelly">
+          <img src="assets/images/her/kelly-3.jpeg" alt="Kelly — photo 3" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+          <span class="image-placeholder">Ajoute kelly-3.jpg</span><span class="card-caption">La magie de toi ✿</span>
+        </button>
+        <button class="gallery-card card-wide" data-full="assets/images/her/kelly-4.jpg" aria-label="Agrandir la photo de Kelly">
+          <img src="assets/images/her/kelly-4.jpeg" alt="Kelly — photo 4" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+          <span class="image-placeholder">Ajoute kelly-4.jpg</span><span class="card-caption">A lovely memory</span>
+        </button>
+      </div>
+      <p class="gallery-hint">Clique sur une photo pour la voir en grand.</p>
+    </section>
+
+    <section class="memories-section section" id="souvenirs">
+      <div class="section-heading">
+        <span class="eyebrow">Chapter two · Us</span>
+        <h2>Nos petits <em>souvenirs</em></h2>
+        <p>Chaque moment partagé a sa petite place dans cet album.</p>
+      </div>
+      <div class="memories-layout">
+        <div class="memory-note">
+          <span class="note-pin">✦</span>
+          <p class="script-note">Together is<br>my favorite place.</p>
+          <p>Les plus beaux souvenirs ne sont pas toujours les plus grands. Parfois, ce sont juste ces petits instants qui restent dans le cœur.</p>
+        </div>
+        <div class="couple-grid">
+          <button class="gallery-card couple-card" data-full="assets/images/us/nous-1.jpg" aria-label="Agrandir notre photo 1">
+            <img src="assets/images/us/nous-12.jpeg" alt="Nous deux — photo 1" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+            <span class="image-placeholder">Ajoute nous-1.jpg</span><span class="card-caption">Un moment à nous ♡</span>
+          </button>
+          <button class="gallery-card couple-card couple-lower" data-full="assets/images/us/nous-2.jpg" aria-label="Agrandir notre photo 2">
+            <img src="assets/images/us/nous-123.jpeg" alt="Nous deux — photo 2" onerror="this.style.display='none'; this.parentElement.classList.add('image-empty');">
+            <span class="image-placeholder">Ajoute nous-2.jpg</span><span class="card-caption">Forever us</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="lettre">
+      <div class="letter-decor">♡</div>
+      <div class="section-heading">
+        <span class="eyebrow">A little message for you</span>
+        <h2>Une lettre rien<br>que pour <em>toi</em></h2>
+        <p>J'ai quelque chose à te dire…</p>
+      </div>
+      <button class="envelope" id="openLetter" type="button" aria-expanded="false" aria-controls="loveLetter">
+        <span class="envelope-heart">♡</span>
+        <span class="envelope-label">Ouvre-moi, Kelly</span>
+        <span class="envelope-action">Clique ici</span>
+      </button>
+      <article class="love-letter" id="loveLetter" hidden>
+        <div class="letter-paper">
+          <span class="letter-date">Pour ma chère Kelly,</span>
+          <p>Je voulais simplement prendre un moment pour te rappeler combien tu es spéciale. Que cette petite page te fasse sourire et te rappelle que tu mérites toute la douceur du monde.</p>
+          <p>Merci pour ta présence, tes sourires et les beaux moments. Que notre histoire continue de s'écrire avec patience, respect et beaucoup d'amour.</p>
+          <p class="letter-sign">Avec tendresse,<br><span>Ton amoureux ♡</span></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="final-note section">
+      <span class="final-star">✧</span>
+      <p class="script-note">You are loved, Kelly.</p>
+      <h2>À toi, ma Princesse.</h2>
+      <p>Ce petit univers est à toi. Aujourd'hui, demain et chaque fois que tu voudras y revenir.</p>
+      <span class="final-heart">♡</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil">Princesse <b>Kelly</b> ♡</a>
+    <p>Créé avec amour, juste pour toi.</p>
+    <span>© <span id="year"></span> · Forever love</span>
+  </footer>
+
+  <audio id="backgroundMusic" loop>
+    <!-- Ajoute ton fichier musical dans assets/music/ et adapte son nom ici -->
+    <source src="assets/music/nous-1.mp4" type="audio/mpeg">
+  </audio>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie" hidden>
+    <button class="lightbox-close" id="closeLightbox" aria-label="Fermer">&times;</button>
+    <img id="lightboxImage" src="" alt="Photo agrandie">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
